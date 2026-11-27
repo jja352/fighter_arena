@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Strike Arena",
+  "description": "Shadow Fight-inspired 2D martial arts fighting game with 6 unique fighters, real-time dodging, combos, and balanced AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
